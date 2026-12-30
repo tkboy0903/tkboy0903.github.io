@@ -15,6 +15,21 @@
 </head>
 <body>
   <div class="label">390 × 844 (mobile)</div>
-  <div class="phone"><div class="screen"><iframe src="https://tkboy0903.github.io/?v=2" title="390px mobile preview"></iframe></div></div>
+  <div class="phone"><div class="screen"><iframe id="f" title="390px mobile preview"></iframe></div></div>
+  <script>
+    (function(){
+      var q = new URLSearchParams(location.search);
+      var f = document.getElementById('f');
+      var y = q.get('y');
+      var target = 'https://tkboy0903.github.io/?v=2';
+      if (q.get('to') === 'gallery') target += '#gallery';
+      f.addEventListener('load', function(){
+        if (y) {
+          try { f.contentWindow.scrollTo(0, parseInt(y, 10)); } catch (e) {}
+        }
+      });
+      f.src = target;
+    })();
+  </script>
 </body>
 </html>
