@@ -86,11 +86,12 @@
   .eyebrow{font-size:13px; letter-spacing:.06em; font-weight:700; color:var(--blue); margin:0 0 6px}
   .hero h1{
     font-size:27px; line-height:1.28; letter-spacing:-.03em; margin:0 0 10px;
-    font-weight:800; text-wrap:balance;
+    font-weight:800;
   }
-  .role{margin:0 0 10px; font-size:15px; color:var(--ink-2); font-weight:600; line-height:1.5; text-wrap:balance}
+  .role{margin:0 0 10px; font-size:15px; color:var(--ink-2); font-weight:600; line-height:1.5}
   .role strong{color:var(--ink); font-weight:800}
-  .nw{white-space:nowrap}
+  .role .role-sep{display:none}
+  .role .role-text{display:block; margin-top:1px}
   .lead{margin:0 0 20px; font-size:16px; color:var(--muted); line-height:1.65}
   .actions{display:flex; flex-wrap:wrap; gap:10px}
   .hero .btn-primary{flex:0 1 auto}
@@ -245,6 +246,8 @@
     .hero-photo img{border-radius:30px}
     .hero h1{font-size:38px; line-height:1.22; margin-bottom:12px}
     .role{font-size:16px}
+    .role .role-sep{display:inline}
+    .role .role-text{display:inline; margin-top:0}
     .lead{font-size:17px; max-width:34em}
     section{margin-top:88px}
     .sec-head h2{font-size:24px}
@@ -275,6 +278,8 @@
     .gallery{grid-template-columns:1fr 1fr !important; gap:10px}
     .shot{break-inside:avoid}
     .sec-head .hint{display:none}
+    .role .role-sep{display:inline}
+    .role .role-text{display:inline; margin-top:0}
     footer{margin-top:14px}
     .ico,.qr-box{-webkit-print-color-adjust:exact; print-color-adjust:exact}
     @page{margin:12mm}
@@ -291,7 +296,7 @@
     <div class="hero-copy">
       <p class="eyebrow">김해 활동 · 소개</p>
       <h1>김해 지역 혁신과 레고·AI 교육을 연결합니다</h1>
-      <p class="role"><strong>박진근</strong> · 컨설팅 · 퍼실리테이션 · <span class="nw">레고/AI 강사</span></p>
+      <p class="role"><strong>박진근</strong> <span class="role-sep" aria-hidden="true">·</span> <span class="role-text">컨설팅 · 퍼실리테이션 · 레고/AI 강사</span></p>
       <p class="lead">지역·조직의 워크숍과 사회혁신 활동을 돕고, 레고·AI·메이커 수업으로 아이들이 직접 만들며 배우도록 함께합니다.</p>
       <div class="actions">
         <a class="btn btn-primary" href="mailto:tkboy0903@naver.com">
