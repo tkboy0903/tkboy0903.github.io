@@ -161,7 +161,7 @@
   .contact p{font-size:14px; color:var(--muted); margin:0 0 14px}
   .mail{
     display:inline-block; font-size:18px; font-weight:800; letter-spacing:-.01em; color:var(--ink);
-    overflow-wrap:anywhere; margin-bottom:14px;
+    overflow-wrap:anywhere; margin-bottom:6px; padding:8px 0;
   }
   .contact-actions{display:flex; flex-wrap:wrap; gap:8px}
   .qr-box{
@@ -215,6 +215,10 @@
     a{color:inherit}
     .url{color:inherit}
     .grid-3{grid-template-columns:1fr 1fr 1fr}
+    .sec-head .hint{display:none}
+    .mono{background:#1d4ed8 !important; color:#fff !important; -webkit-print-color-adjust:exact; print-color-adjust:exact; box-shadow:none}
+    .ico,.qr-box{-webkit-print-color-adjust:exact; print-color-adjust:exact}
+    @page{margin:12mm}
   }
   @media (prefers-reduced-motion:reduce){
     *{transition:none !important; scroll-behavior:auto}
